@@ -13,7 +13,7 @@ Challenges:
 * tes
 
 Contributions:
-* Sara:
+* Sarah:
 * Amelie: GitHub Wiki & Front Description
 * Efetobore: GitHub starter
 
