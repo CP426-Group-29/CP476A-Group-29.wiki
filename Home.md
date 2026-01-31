@@ -1,6 +1,6 @@
 Meeting 1 – Project Planning
 
-Date: 2026-01-25
+Date: 2026-01-25; 1 hour meeting
 
 Participants: Sarah, Amelie, Efetobore
 
