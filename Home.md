@@ -2,7 +2,7 @@ Meeting 1 – Project Planning
 
 Date: 2026-01-25
 
-Participants: Sarah, Amelie, Adi
+Participants: Sarah, Amelie, Efetobore
 
 Agenda:
 * Select project idea
@@ -23,7 +23,7 @@ Initial Task Assignments
 * Amelie
 1. Part 1 – Project statement and motivation
 2. Part 5 – Target users and scope
-* Adi
+* Efetobore
 1. Part 2 – Features and system functionality
 2. Part 4 – Navigation and use cases
 * Sarah
