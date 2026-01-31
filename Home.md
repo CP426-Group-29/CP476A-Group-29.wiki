@@ -1,6 +1,7 @@
 Meeting 1 – Project Planning
 
 Date: 2026-01-25
+
 Participants: Sarah, Amelie, Adi
 
 Agenda:
